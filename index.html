@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script>
+        let sub1 = Number(prompt("Enter mark of English: "));
+        let sub2 = Number(prompt("Enter mark of Maths: "));
+        let sub3 = Number(prompt("Enter mark of Social: "));
+        let sub4 = Number(prompt("Enter mark of Physics: "));
+        let sub5 = Number(prompt("Enter mark of Malayalam: "));
+
+        let total = sub1+sub2+sub3+sub4+sub5;
+        alert("Total marks is "+ total);
+        let avg= total/5 ;
+        alert("Average mark is "+avg);
+
+        
+    if (avg >= 90) {
+      alert("Grade: A+");
+    } 
+    else if (avg >= 80 && avg < 90) {
+      alert("Grade: A");
+    } 
+    else if (avg >= 70 && avg < 80) {
+      alert("Grade: B");
+    } 
+    else if (avg >= 60 && avg < 70) {
+      alert("Grade: C");
+    } 
+    else if (avg >= 50 && avg < 60) {
+      alert("Grade: D");
+    } 
+    else {
+      alert("Grade: F");
+    }
+
+         
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
